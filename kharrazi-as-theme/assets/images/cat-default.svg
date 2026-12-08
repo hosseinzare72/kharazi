@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="تصویر دسته‌بندی">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4f4"/><stop offset="1" stop-color="#d3e0e0"/></linearGradient></defs>
+  <rect width="400" height="400" fill="url(#c)"/>
+  <g fill="none" stroke="#254b4e" stroke-opacity="0.28" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="200" cy="176" r="52"/>
+    <path d="M148 250c0-28 23-48 52-48s52 20 52 48"/>
+    <path d="M120 300h160"/>
+  </g>
+  <g fill="#254b4e" fill-opacity="0.1"><circle cx="96" cy="96" r="26"/><circle cx="316" cy="112" r="16"/><circle cx="300" cy="330" r="22"/></g>
+</svg>

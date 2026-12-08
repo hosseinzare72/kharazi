@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="پس‌زمینه پیش‌فرض">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8efef"/><stop offset="0.55" stop-color="#d6e3e3"/><stop offset="1" stop-color="#bfd2d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#254b4e" stroke-opacity="0.14" stroke-width="2">
+    <circle cx="742" cy="128" r="82"/><circle cx="742" cy="128" r="46"/>
+    <path d="M106 470c58-46 116-46 174 0s116 46 174 0 116-46 174 0 116 46 174 0"/>
+    <path d="M60 400c58-46 116-46 174 0s116 46 174 0 116-46 174 0 116 46 174 0" stroke-opacity="0.08"/>
+  </g>
+  <g fill="#254b4e" fill-opacity="0.08"><circle cx="186" cy="150" r="7"/><circle cx="222" cy="186" r="5"/><circle cx="150" cy="196" r="4"/></g>
+</svg>

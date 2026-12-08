@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#eaf0f1"/>
+  <g fill="none" stroke="#b9c9c4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M326 138 200 28 74 138v172a24 24 0 0 0 24 24h204a24 24 0 0 0 24-24z"/>
+    <path d="M74 150h252"/>
+  </g>
+  <text x="200" y="248" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="26" fill="#778783" direction="rtl">تصویر محصول</text>
+</svg>

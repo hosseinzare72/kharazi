@@ -1,0 +1,67 @@
+/* خرازی آس — استایل پنل مدیریت قالب */
+/* فونت وزیرمتن در پیشخوان هم بارگذاری می‌شود تا پنل تنظیمات با همان
+ * فونت سایت دیده شود (پیش‌تر پیشخوان فونت پیش‌فرض وردپرس را می‌گرفت). */
+@font-face { font-family: Vazirmatn; src: url('fonts/Vazirmatn-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Vazirmatn; src: url('fonts/Vazirmatn-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: Vazirmatn; src: url('fonts/Vazirmatn-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: Vazirmatn; src: url('fonts/Vazirmatn-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+.khas-panel, .khas-panel *, .khas-guide, .khas-guide * { font-family: Vazirmatn, Tahoma, Arial, sans-serif; }
+.khas-panel, .khas-guide { max-width: 1080px; }
+/* چیدمان پنل: برچسب سمت راست، فیلد سمت چپ — مطابق جهت راست‌به‌چپ.
+ * پیش‌تر ستون برچسب ۲۴۰ پیکسل از سمت چپ گرفته می‌شد و برچسب‌های بلند
+ * فارسی می‌شکستند. */
+.khas-panel .khas-field { grid-template-columns: minmax(180px, 300px) minmax(0, 1fr); }
+.khas-panel .khas-field-label { text-align: right; line-height: 1.7; }
+.khas-panel .khas-field-input { text-align: right; }
+.khas-panel .khas-field-input input[type="text"], .khas-panel .khas-field-input input[type="email"], .khas-panel .khas-field-input input[type="url"], .khas-panel .khas-field-input textarea { width: 100%; max-width: 640px; }
+.khas-panel .regular-text { width: 100%; max-width: 640px; }
+.khas-panel .khas-field-input input[dir="ltr"] { text-align: left; }
+.khas-panel .khas-tab-btn { font-family: inherit; }
+.khas-panel .khas-fields { gap: 0; }
+.khas-panel .button, .khas-panel .button-primary { font-family: inherit; }
+.khas-panel-title { display: flex; align-items: center; gap: 10px; }
+.khas-panel-title .khas-icon { width: 28px; height: 28px; color: #254b4e; }
+
+.khas-quicklinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+
+.khas-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 0; border-bottom: 2px solid #d0dfe0; padding-bottom: 0; }
+.khas-tab-btn { background: #f0f4f4; border: 1px solid #d0dfe0; border-bottom: 0; border-radius: 10px 10px 0 0; padding: 10px 16px; font-size: 13px; font-weight: 600; color: #22313d; cursor: pointer; }
+.khas-tab-btn:hover { background: #e3ecec; }
+.khas-tab-btn.is-active { background: #254b4e; border-color: #254b4e; color: #fff; }
+
+.khas-tab-panel { background: #fff; border: 1px solid #d0dfe0; border-top: 0; border-radius: 0 0 12px 12px; padding: 20px 24px 14px; }
+.khas-tab-heading { margin: 0 0 6px; font-size: 17px; color: #254b4e; }
+
+.khas-fields { display: grid; gap: 4px; }
+.khas-field { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid #f0f4f4; align-items: start; }
+.khas-field:last-child { border-bottom: 0; }
+.khas-field-label { font-weight: 600; font-size: 13px; padding-top: 5px; }
+.khas-field-input .description { margin: 6px 0 0; color: #667; font-size: 12px; }
+.khas-default-note { margin: 4px 0 0; color: #946b00; font-size: 11px; background: #fff8e5; border-radius: 4px; padding: 3px 7px; display: inline-block; }
+.khas-field-input textarea.large-text { min-height: 70px; }
+
+/* فیلد تصویر */
+.khas-media { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.khas-media-preview { display: inline-flex; align-items: center; justify-content: center; width: 96px; height: 72px; border-radius: 8px; border: 1px dashed #c3d4d5; background: #f6f9f9 center/cover no-repeat; overflow: hidden; }
+.khas-media-preview img { max-width: 100%; max-height: 100%; display: block; }
+.khas-media-buttons { display: inline-flex; gap: 8px; }
+
+/* فیلد رنگ */
+.khas-color-field { display: inline-flex; align-items: center; gap: 8px; }
+.khas-color-field input[type="color"] { width: 46px; height: 34px; padding: 2px; border: 1px solid #c3d4d5; border-radius: 6px; background: #fff; cursor: pointer; }
+.khas-color-hex { direction: ltr; width: 260px; }
+
+.khas-tab-foot { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding-top: 12px; border-top: 2px solid #f0f4f4; flex-wrap: wrap; }
+.khas-reset-note { margin: 0; font-size: 12px; color: #667; }
+.khas-reset-btn { color: #b32d2e !important; border-color: #b32d2e !important; }
+.khas-reset-btn:hover { background: #b32d2e !important; color: #fff !important; }
+
+/* راهنما */
+.khas-guide-body h2 { font-size: 16px; color: #254b4e; margin: 26px 0 8px; }
+.khas-guide-body { background: #fff; border: 1px solid #d0dfe0; border-radius: 12px; padding: 10px 24px 24px; }
+
+@media (max-width: 782px) {
+	.khas-field { grid-template-columns: 1fr; gap: 4px; }
+	.khas-field-label { padding-top: 0; }
+	.khas-panel-title .khas-icon { width: 22px; height: 22px; }
+}

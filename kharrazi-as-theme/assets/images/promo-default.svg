@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="تصویر پیشنهاد ویژه">
+  <defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f6f6"/><stop offset="1" stop-color="#dbe7e7"/></linearGradient></defs>
+  <rect width="300" height="300" fill="url(#p)"/>
+  <g fill="none" stroke="#254b4e" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round">
+    <path d="M112 152l38 38 76-76"/><circle cx="150" cy="150" r="96" stroke-opacity="0.12"/>
+  </g>
+  <g fill="#254b4e" fill-opacity="0.12"><circle cx="238" cy="70" r="18"/><circle cx="62" cy="238" r="26"/></g>
+</svg>
